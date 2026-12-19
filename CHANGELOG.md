@@ -12,3 +12,9 @@ Initialized private project, phase milestones, privacy rules, test plan and CI. 
 - Ranked watch audio options, checked one F-Droid artifact on Fedora and excluded incompatible Wear builds.
 - Compared Pixel and Tab data paths, documented privacy and duplicate controls, and specified battery benchmarks and staged rollback.
 - No watch access, installations, new cloud connections or functional validation in this phase.
+
+### Music first
+
+- Promoted #7 to P0 and deferred #6, #8 and #9. Preserved all tasks.
+- Selected the pinned Vanilla Music 1.3.2 build for an approval-gated trial. Inspected binary permissions and additional native watch alternatives.
+- Added local MP3 synthesis, guarded transfer and mocked safety checks. Fedora decoded three original tracks and passed the dry run. No watch connection or installation.

@@ -18,7 +18,7 @@
 | Manifest string review | External read/write, audio settings, wake lock, foreground service, newer media and notification names. No INTERNET found. Check actual SDK guards and runtime prompts before granting anything |
 | Vulnerability review | Upstream public GitHub security advisories query returned no entries. No full dependency audit, CVE clearance or assurance for third-party builds |
 
-Only this open-source sample was downloaded for static inspection. No APK executed. Other Play watch splits and NetEase signer, digest, transitive dependencies, vulnerabilities and exact installed size remain unverified. No approval to sideload follows from this report.
+During Phase 2 only this open-source sample was downloaded for static inspection. The [music-first follow-up](MUSIC_TRIAL.md) separately inspected and rejected Myusiq Wear. No APK executed. Other Play watch splits and NetEase signer, digest, transitive dependencies, vulnerabilities and exact installed size remain unverified. No approval to sideload follows from this report.
 
 ## Acceptance checklist for each future binary
 

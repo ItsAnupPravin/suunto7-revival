@@ -2,7 +2,11 @@
 
 Choose by evidence of an actual watch workflow first, then provenance, API and ABI, privacy, cost and transfer effort. **No exact release has passed the complete Suunto 7 test.** Ranking gives the order of investigation, not authorization to install. If Play filters a package out, skip it. Prefer free local files and no account after provisioning.
 
-## Ranked matrix
+## Current installation decision
+
+[Vanilla Music 1.3.2](MUSIC_TRIAL.md) is first for a controlled installation trial because we could verify the exact artifact. WearMedia remains first for native Play eligibility. New native candidates and the full permission review are in the trial record.
+
+## Phase 2 research ranking
 
 D = publisher claim, C = community, I = inspected, P = plausible only, ? = unresolved. P/S/R means playlists, shuffle, repeat. For every row screen-off, concurrent Suunto GPS/HR and battery/RAM cost are unknown until [tests](TEST_PLAN.md). Background support alone cannot establish screen-off endurance. Unknown includes absence of credible evidence, not a negative result.
 
