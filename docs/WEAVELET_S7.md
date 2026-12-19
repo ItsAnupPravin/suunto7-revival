@@ -66,9 +66,12 @@ already in the public Music directory, and a local track was played.
   off; repeat advanced Off → All → One → Off. Settings were left Off.
 - **Headphones:** user reports local playback works through headphones. The
   A2DP route was not independently inspected over ADB.
+- **Native workout coexistence:** user confirms music played during a native
+  Suunto GPS workout. This is user-reported rather than independently observed
+  over ADB.
 - **Not yet verified:** playback with internet disabled, physical notification
-  interaction, simultaneous native GPS workout recording, workout saving, and
-  sustained battery use.
+  interaction, successful workout save/appearance in Suunto App, and sustained
+  battery use.
 
 Phone-to-watch transfer is not implemented in this app version; Fedora ADB is
 the available transfer path.
