@@ -2,9 +2,13 @@
 
 Choose by evidence of an actual watch workflow first, then provenance, API and ABI, privacy, cost and transfer effort. **No exact release has passed the complete Suunto 7 test.** Ranking gives the order of investigation, not authorization to install. If Play filters a package out, skip it. Prefer free local files and no account after provisioning.
 
-## Current installation decision
+## Watch Play Store check · 2026-12-19
 
-[Vanilla Music 1.3.2](MUSIC_TRIAL.md) is first for a controlled installation trial because we could verify the exact artifact. WearMedia remains first for native Play eligibility. New native candidates and the full permission review are in the trial record.
+On this Suunto 7, Google Play marked the current versions of Fyn Music Player (com.kk.fynmusicplayer), MP3 Player Local Music WearOS (com.pixelwatch.audioplayer), WearMedia and hk.asc.wearmusicplayer incompatible. The first two remained absent. NavMusic returned a connection error, so eligibility is unresolved.
+
+[Wear Music Player by Quky](https://play.google.com/store/apps/details?id=com.softlink.wearmusicplayer) showed a pending download when opened. No Install button was pressed by the operator. Play completed that queue during inspection. Initiator unknown. Package manager verified version 1.0.0 (28), minimum API 28, target 35, armeabi-v7a, Play installer and unlaunched state. No runtime grants were issued by the operator. Internet and boot permissions are present, shared storage read permission was not listed. Companion transfer may be required. No offline, pricing, signature fingerprint or playback claims verified.
+
+Confirm owner intent before testing or removing Quky. If retained, evaluate the native UI and transfer requirements before considering the separate Vanilla trial. Preserve stock services. Removal would erase local app data and requires approval.
 
 ## Phase 2 research ranking
 

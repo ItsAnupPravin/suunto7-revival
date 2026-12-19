@@ -1,6 +1,6 @@
 # First offline music trial · #7
 
-**Prepared on Fedora, awaiting approval. No watch access.** Existing health and sync tasks stay deferred. Success requires standalone audio plus safe native workout recording. No stock packages or original music are to be changed.
+**Vanilla fallback only, awaiting approval.** See [current Play results](MUSIC_OPTIONS.md) first. Existing health and sync tasks stay deferred. Success requires standalone audio plus safe native workout recording. No stock packages or original music are to be changed.
 
 ## Candidate decision
 
