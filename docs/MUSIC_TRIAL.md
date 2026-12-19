@@ -1,6 +1,13 @@
 # First offline music trial · #7
 
-**Vanilla fallback only, awaiting approval.** See [current Play results](MUSIC_OPTIONS.md) first. Existing health and sync tasks stay deferred. Success requires standalone audio plus safe native workout recording. No stock packages or original music are to be changed.
+**Failed on stock Suunto 7. Do not retry the same binary.** The remainder documents the original trial plan.
+
+## Device result
+
+The pinned F-Droid build installed on API 28. Both approved shared-storage grants were confirmed. PlaybackService crashed repeatedly before library testing. Android reported no appwidget service or feature. The [tagged service](https://github.com/vanilla-music/vanilla/blob/1.3.2/app/src/main/java/ch/blinkenlights/android/vanilla/PlaybackService.java) calls initWidgets unconditionally. [OneCellWidget.checkEnabled](https://github.com/vanilla-music/vanilla/blob/1.3.2/app/src/main/java/ch/blinkenlights/android/vanilla/OneCellWidget.java) calls getAppWidgetIds on the missing manager. The operator stopped the trial app and verified stopped state. No music copied for Vanilla. No modifications to Quky or stock services. Do not attempt to install system components. A source change would require separate review and approval.
+
+## Original plan
+ See [current Play results](MUSIC_OPTIONS.md) first. Existing health and sync tasks stay deferred. Success requires standalone audio plus safe native workout recording. No stock packages or original music are to be changed.
 
 ## Candidate decision
 

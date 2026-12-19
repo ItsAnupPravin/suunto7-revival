@@ -2,6 +2,10 @@
 
 Choose by evidence of an actual watch workflow first, then provenance, API and ABI, privacy, cost and transfer effort. **No exact release has passed the complete Suunto 7 test.** Ranking gives the order of investigation, not authorization to install. If Play filters a package out, skip it. Prefer free local files and no account after provisioning.
 
+## Latest trial outcomes
+
+Quky indexed five additional checksum-verified tracks. The owner reported a 60-second wait or Premium prompt, which conflicts with uninterrupted free playback. [Vanilla Music 1.3.2 failed at runtime](MUSIC_TRIAL.md) due to a missing Android appwidget service despite passing static checks. Earlier rankings are historical.
+
 ## Watch Play Store check · 2026-12-19
 
 On this Suunto 7, Google Play marked the current versions of Fyn Music Player (com.kk.fynmusicplayer), MP3 Player Local Music WearOS (com.pixelwatch.audioplayer), WearMedia and hk.asc.wearmusicplayer incompatible. The first two remained absent. NavMusic returned a connection error, so eligibility is unresolved.
