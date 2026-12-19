@@ -64,9 +64,11 @@ already in the public Music directory, and a local track was played.
   unverified.
 - **Shuffle/repeat:** passed at the app-state level. Shuffle toggled on and
   off; repeat advanced Off → All → One → Off. Settings were left Off.
-- **Not yet verified:** headphones/A2DP audio, playback with internet disabled,
-  physical notification interaction, simultaneous
-  native GPS workout recording, workout saving, and sustained battery use.
+- **Headphones:** user reports local playback works through headphones. The
+  A2DP route was not independently inspected over ADB.
+- **Not yet verified:** playback with internet disabled, physical notification
+  interaction, simultaneous native GPS workout recording, workout saving, and
+  sustained battery use.
 
 Phone-to-watch transfer is not implemented in this app version; Fedora ADB is
 the available transfer path.

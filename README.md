@@ -1,6 +1,6 @@
 # Suunto 7 Revival
 
-**Offline music first · #7 is active.** The [Weavelet S7 API 28 port](docs/WEAVELET_S7.md) is installed. It detects local MP3s, plays in the background and with the screen off, and responds to a system media play/pause key. Shuffle and repeat modes work in the player UI. Bluetooth headphones, direct notification taps, workout coexistence and sustained battery use still need validation. Preserve native Suunto workouts and LifeQ. Health restoration, synchronization and tablet work are deferred.
+**Offline music first · #7 is active.** The [Weavelet S7 API 28 port](docs/WEAVELET_S7.md) is installed. It detects local MP3s, plays in the background and with the screen off, and responds to a system media play/pause key. Shuffle and repeat modes work in the player UI. The user reports successful headphone output. Direct notification taps, workout coexistence and sustained battery use still need validation. Preserve native Suunto workouts and LifeQ. Health restoration, synchronization and tablet work are deferred.
 
 [Private board](https://github.com/users/ItsAnupPravin/projects/1/views/2) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md) · [Baseline](docs/BASELINE.md) · [Approval plan](docs/RESTORATION_PLAN.md)
 
