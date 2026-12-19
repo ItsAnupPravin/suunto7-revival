@@ -1,6 +1,6 @@
 # Suunto 7 Revival
 
-Preserve stock Suunto tracking while testing offline MP3 playback, Bluetooth audio and modern sync. No device results yet.
+Preserve stock Suunto tracking while testing offline MP3 playback, Bluetooth audio and modern sync. See the [read-only device baseline](docs/BASELINE.md). Functional tests remain pending.
 
 [Project](https://github.com/users/ItsAnupPravin/projects/1) · [Roadmap](ROADMAP.md) · [Safety](SECURITY.md) · [Test plan](docs/TEST_PLAN.md) · [Compatibility](docs/COMPATIBILITY.md)
 
