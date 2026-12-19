@@ -1,6 +1,6 @@
 # Rollback and stop conditions
 
-No Phase 2 watch changes to undo. Before any Phase 3 change capture the current value, existing ownership, paired status, package version, file list and accessible backup locally. No full-device restore assumed. Stop when rollback depends on reset, flashing, lost signing keys or deleting original data. Obtain approval before each corrective write.
+The Phase 2 watch checks were read-only. Phase 3 added the isolated Weavelet S7 test app; its rollback is below. Before any further watch change capture the current value, existing ownership, paired status, package version, file list and accessible backup locally. No full-device restore assumed. Stop when rollback depends on reset, flashing, lost signing keys or deleting original data. Obtain approval before each corrective write.
 
 - **R1 — native and power settings.** Reverse only the latest approved toggle, tile, face or GPS accuracy setting using the same UI. Restore original brightness and connectivity where applicable. Verify daily views, recording and sync. Never remove stock packages.
 - **R2 — maps.** Exit guidance. Remove only a newly created test route or custom area through the supported UI after confirming identity and cloud effects. If no selective removal exists, leave cache intact. Never clear Suunto data or replace a needed offline area without a recovery plan.
@@ -9,3 +9,19 @@ No Phase 2 watch changes to undo. Before any Phase 3 change capture the current 
 - **R5 — data sharing.** Stop new transfers first. Disconnect only new integrations at the destination and provider, revoke new OAuth and Health Connect grants, and sign out of a new tablet session. Review retained server data and local exports separately. Revocation does not erase prior uploads. Never bulk-delete, remove the existing watch account or unpair. Review any duplicate by source ID and keep the original.
 
 For lost tracking, unexpected authentication, overheating, unexpected permissions or pairing/reset prompts stop testing. Preserve evidence privately and record a sanitized blocker before considering another action.
+# Weavelet S7 rollback
+
+Weavelet S7 is isolated under package
+`com.itsanuppravin.suunto7revival.weavelet`. If it misbehaves, uninstall only
+that package from Fedora after confirming the currently connected serial:
+
+```sh
+adb devices -l
+adb -s <verified-watch-serial> uninstall com.itsanuppravin.suunto7revival.weavelet
+```
+
+Uninstalling removes Weavelet and its private settings. It does not remove
+public music under `/sdcard/Music`, Quky, FastMediaSorter, Suunto/LifeQ
+services, workout history or firmware. The app’s `READ_EXTERNAL_STORAGE`
+permission can also be revoked through Settings → Apps → Weavelet S7 →
+Permissions if the app remains installed.
