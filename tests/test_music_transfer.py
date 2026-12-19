@@ -29,7 +29,7 @@ class MusicTransferTests(unittest.TestCase):
             return self.rows
         self.assertEqual(args[:3], ("adb", "-t", "5"))
         if args[3] == "push":
-            self.assertEqual(args[4], str(self.file))
+            self.assertTrue(self.file.samefile(args[4]))
             self.assertNotIn("&", args[5])
             return ""
         if args[4] == "getprop":
