@@ -46,3 +46,7 @@ No ABI, playback or security clearance for excluded releases. No manifest edits 
 ## Last resort, design only
 
 After documented failures and separate approval, propose API 28, standalone round UI, platform MediaPlayer and MediaSession in a user-started foreground service with notification. Use system MP3 decoding, MediaStore or read-only Music folder, persisted queue, playlists, shuffle/repeat, big controls and headphone buttons. Handle focus loss, pause on disconnect, release resources on stop, no continuous polling, network, analytics, sensor access, account or phone app. Use existing file transfer. Compare against the same battery and workout controls. [Android background playback](https://developer.android.com/media/media3/session/background-playback) explains the service pattern. No development authorized.
+
+## Round watch and Pixel alternative
+
+See the [TeenyTune source assessment](ROUND_PLAYER.md) for a proposed API 28 port with independent phone playback and selective watch transfer. Upstream APKs are incompatible with this watch.

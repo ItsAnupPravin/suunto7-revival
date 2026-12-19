@@ -19,3 +19,4 @@ Initialized private project, phase milestones, privacy rules, test plan and CI. 
 - Selected the pinned Vanilla Music 1.3.2 build for an approval-gated trial. Inspected binary permissions and additional native watch alternatives.
 - Added local MP3 synthesis, guarded transfer and mocked safety checks. Fedora decoded three original tracks and passed the dry run. No watch connection or installation.
 - Watch Play Store excluded both requested builds. A separate queued Quky download completed. Verified package metadata only, then disconnected ADB.
+- Assessed TeenyTune, Myusiq and WearMusicPlayer sources for a round watch player with selective Pixel transfers. Recorded the API 28 port proposal under #7.
