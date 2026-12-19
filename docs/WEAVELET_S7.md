@@ -69,9 +69,10 @@ already in the public Music directory, and a local track was played.
 - **Native workout coexistence:** user confirms music played during a native
   Suunto GPS workout. This is user-reported rather than independently observed
   over ADB.
+- **Workout save/sync:** user confirms the test workout saved and appeared in
+  Suunto App.
 - **Not yet verified:** playback with internet disabled, physical notification
-  interaction, successful workout save/appearance in Suunto App, and sustained
-  battery use.
+  interaction, and sustained battery use.
 
 Phone-to-watch transfer is not implemented in this app version; Fedora ADB is
 the available transfer path.
