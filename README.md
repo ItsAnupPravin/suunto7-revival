@@ -7,7 +7,7 @@
 ## Decisions
 
 - The installed Suunto versions match the documented firmware. [Check daily metrics and a control workout](docs/HEALTH_CAPABILITIES.md) before touching settings. HRV and native VO₂ max are outside the supported plan.
-- [Vanilla Music and WearMedia](docs/MUSIC_OPTIONS.md) lead different tests. Play rejected the current WearMedia build. Quky installed from a pending Play download and remains untested. One open-source artifact passed [static checks](docs/COMPATIBILITY.md). No player has passed the workout test.
+- [Vanilla Music and WearMedia](docs/MUSIC_OPTIONS.md) lead different tests. Play rejected the current WearMedia build. Quky detected one local MP3 and passed a brief play/pause check. One open-source artifact passed [static checks](docs/COMPATIBILITY.md). No player has passed the workout test.
 - Keep the [Pixel as sole companion](docs/SYNC_OPTIONS.md). Use local export or an approved browser dashboard on the Tab. Follow [data boundaries](docs/ARCHITECTURE.md).
 - [Measure endurance](docs/BATTERY_PLAN.md) under matched loads. [Test plan](docs/TEST_PLAN.md) and [rollback](docs/ROLLBACK.md) apply to each proposed change.
 

@@ -20,3 +20,4 @@ Initialized private project, phase milestones, privacy rules, test plan and CI. 
 - Added local MP3 synthesis, guarded transfer and mocked safety checks. Fedora decoded three original tracks and passed the dry run. No watch connection or installation.
 - Watch Play Store excluded both requested builds. A separate queued Quky download completed. Verified package metadata only, then disconnected ADB.
 - Assessed TeenyTune, Myusiq and WearMusicPlayer sources for a round watch player with selective Pixel transfers. Recorded the API 28 port proposal under #7.
+- Verified Quky single-track discovery from its own Music directory and brief play/pause state transitions. Headphone and offline operation pending.

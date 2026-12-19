@@ -6,9 +6,15 @@ Choose by evidence of an actual watch workflow first, then provenance, API and A
 
 On this Suunto 7, Google Play marked the current versions of Fyn Music Player (com.kk.fynmusicplayer), MP3 Player Local Music WearOS (com.pixelwatch.audioplayer), WearMedia and hk.asc.wearmusicplayer incompatible. The first two remained absent. NavMusic returned a connection error, so eligibility is unresolved.
 
-[Wear Music Player by Quky](https://play.google.com/store/apps/details?id=com.softlink.wearmusicplayer) showed a pending download when opened. No Install button was pressed by the operator. Play completed that queue during inspection. Initiator unknown. Package manager verified version 1.0.0 (28), minimum API 28, target 35, armeabi-v7a, Play installer and unlaunched state. No runtime grants were issued by the operator. Internet and boot permissions are present, shared storage read permission was not listed. Companion transfer may be required. No offline, pricing, signature fingerprint or playback claims verified.
+[Wear Music Player by Quky](https://play.google.com/store/apps/details?id=com.softlink.wearmusicplayer) showed a pending download when opened. No Install button was pressed by the operator. Play completed that queue during inspection. Initiator unknown. Package manager verified version 1.0.0 (28), minimum API 28, target 35, armeabi-v7a, Play installer and unlaunched state. No runtime grants were issued by the operator. Internet and boot permissions are present, shared storage read permission was not listed.
 
-Confirm owner intent before testing or removing Quky. If retained, evaluate the native UI and transfer requirements before considering the separate Vanilla trial. Preserve stock services. Removal would erase local app data and requires approval.
+## Quky 1.0.0 · single-track trial
+
+The owner authorized one original MP3. The nested Music/playlists/RevivalTest folder produced no library entry after restart. Moving the same verified file directly to `/sdcard/Android/data/com.softlink.wearmusicplayer/files/Music/SalmonStudy1.mp3` and reopening the idle app displayed its title. The empty test folder was removed. Sync metadata was untouched. The generic transfer script targets a different directory and is not validated for Quky.
+
+The 24-second, 385071-byte sample matched its source SHA-256. Play advanced the progress ring and Android reported Quky MediaPlayer started. A media pause command changed the session to paused. The recognized test copy remains for follow-up. No phone companion was needed for this copy. No changes to permissions, pairing or volume.
+
+Pending: audible Bluetooth output, screen-off endurance, phone and network absence, playlist management, free-tier limits, workout coexistence and saving. Before removing the sample obtain approval and verify its path and checksum. Preserve all other files.
 
 ## Phase 2 research ranking
 

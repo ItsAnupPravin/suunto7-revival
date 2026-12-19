@@ -7,7 +7,7 @@ P0 is standalone music with native GPS recording. P1 covers deferred health and 
 | 0 | Private repository, project and CI · #1 | Complete |
 | 1 | Authorized [read-only inventory](docs/BASELINE.md) · #2–3 | Complete |
 | 2 | [Compatibility research](docs/COMPATIBILITY.md) · #4–5 | Research complete. Runtime evidence pending |
-| 3 | [Standalone music](docs/MUSIC_TRIAL.md) · #7 P0 | Quky installed from Play queue, awaiting test decision. MP3, headphones, screen off, workout save and battery checks |
+| 3 | [Standalone music](docs/MUSIC_TRIAL.md) · #7 P0 | Quky local file detection and brief play/pause passed. Bluetooth and offline trials pending. MP3, headphones, screen off, workout save and battery checks |
 | 3B | [Deferred restoration](docs/RESTORATION_PLAN.md) · #6 → #8 → #9 | Resume after #7 passes. Health, navigation, Pixel, tablet and broader endurance tuning |
 | 4 | Fedora and Windows automation · #10 | Deferred until procedures are repeatable |
 

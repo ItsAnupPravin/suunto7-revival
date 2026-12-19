@@ -25,4 +25,4 @@
 - Build both artifacts, lint for unsupported APIs and inspect merged permissions, package, minimum SDK, ARM libraries, hashes and signer. Test round API 28 launch, partial transfer recovery, duplicate names, playlist persistence and file selection. Check three transferred tracks from a larger library, verify unselected files stay on phone, then run [offline and GPS tests](TEST_PLAN.md).
 - No health permissions or service changes. Preserve existing players. Stop on failure. Before uninstall preserve playlists and originals since uninstall removes private copies. Remove only the trial pair with approval and verify existing apps remain intact.
 
-Design approval, installation on each device and actual transfer are separate decisions. Existing Quky session and playback remain untested.
+Design approval, installation on each device and actual transfer are separate decisions. Quky passed a brief local play/pause check. See [trial evidence](MUSIC_OPTIONS.md).
