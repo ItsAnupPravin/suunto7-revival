@@ -60,3 +60,22 @@ After documented failures and separate approval, propose API 28, standalone roun
 ## Round watch and Pixel alternative
 
 See the [TeenyTune source assessment](ROUND_PLAYER.md) for a proposed API 28 port with independent phone playback and selective watch transfer. Upstream APKs are incompatible with this watch.
+
+## Follow-up · 14 Play listings checked directly on Suunto 7
+
+Vanilla Music was uninstalled at the owner's request. Package absence verified, Quky and all six MP3s retained. No replacement installed. Install buttons indicate store eligibility only. No new runtime or power tests.
+
+| Watch result | Candidates |
+| --- | --- |
+| Install offered | Fast Media Sorter & Organizer, MicroPlayer, AnExplorer, Spotify, YouTube Music |
+| Incompatible | Wear Casts, Aloud, WristTales, Windkracht8 Wear Music Player, Poweramp, Xloont Opus Music |
+| Inconclusive | TimberX and Allstarsoft Wear Music showed connection errors. Musicolet had no visible install action |
+
+1. [Fast Media Sorter & Organizer](https://play.google.com/store/apps/details?id=com.sza.fastmediasorter) is the first open-source Play trial. [Upstream status](https://github.com/SerZhyAle/FastMediaSorter_mob_v2/blob/6bebe935d5969d8bdccb3acef7a8171f66fbafb9/docs/WEAR_OS_STATUS.md) describes local playback, background service and phone transfer in the standard build. [Setup guide](https://github.com/SerZhyAle/FastMediaSorter_mob_v2/blob/6bebe935d5969d8bdccb3acef7a8171f66fbafb9/docs/content/recipes/wear-installation-and-pairing.md) describes a limited Play release. Check actual feature availability first. Upstream reports about 70% of one core during a playback test, not a Suunto measurement. Decline unrelated microphone, location and network features. Stop for unexpected privileges.
+2. [MicroPlayer](https://play.google.com/store/apps/details?id=org.microplayer) offers free local browsing and playback. Watch listing warns of a required mobile app. Playlists and settings are premium. Verify phone absence and automatic advance before relying on it. Do not start FTP.
+3. [AnExplorer](https://anexplorer.io/features/music-player/watch-wear) is a file manager option. Playback and transfer claims vary across editions. Check background audio and free controls. Avoid broad file permissions without consent.
+4. [YouTube Music](https://support.google.com/youtubemusic/answer/9716522?hl=en) allows offline listening for personal uploads without Premium generally. [Watch downloads](https://support.google.com/wearos/answer/11167087?hl=en) are documented separately. Verify combination before relying on it. No cloud upload without consent. [Spotify](https://support.spotify.com/us/article/spotify-on-wear-os/) requires Premium for music downloads. Free podcast downloads do not cover the music requirement.
+
+[yzkn 1.0](https://github.com/yzkn/WearMusicPlayer/tree/c30290e435b530539e4d4b8666ee81f4a7174e1b) is a legacy fallback only. 2015 APK, API 20 minimum, target 21, API 28 signature verification accepted v1, no independent signer confirmation. Watch feature, MP3 folder, repeat and shuffle present. Activity releases player on destruction, no declared playback service. [TimberX 1.8](https://github.com/naman14/TimberX/releases/tag/v1.8) passed API 28 v2 signature verification but no dedicated standalone watch build established. Neither installed.
+
+Next with approval: install one official watch variant, inspect features and permission prompts, then test two local tracks in shared Music storage, offline transition past 60 seconds, screen-off, Bluetooth and a separately approved GPS control. Preserve Quky. Remove only trial files and package after rollback approval.

@@ -22,3 +22,4 @@ Initialized private project, phase milestones, privacy rules, test plan and CI. 
 - Assessed TeenyTune, Myusiq and WearMusicPlayer sources for a round watch player with selective Pixel transfers. Recorded the API 28 port proposal under #7.
 - Verified Quky single-track discovery from its own Music directory and brief play/pause state transitions. Headphone and offline operation pending.
 - Recorded the Quky wait prompt and Vanilla Music 1.3.2 startup failure on the stock watch. Stopped the failed trial before copying audio.
+- Uninstalled Vanilla Music with approval. Verified Quky and six files remain. Recorded 14 on-watch Play eligibility checks. No replacement installed.
